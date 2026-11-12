@@ -1,2 +1,2 @@
 # Montagem do Sensor Ultrassônico HC SR04
-<img width="483" height="278" alt="image" src="https://github.com/user-attachments/assets/ac820677-76b4-42e0-ab65-5e5807fd9cc2" />
+<img width="475" height="253" alt="image" src="https://github.com/user-attachments/assets/690ce373-13d4-4a37-a6b7-2e2dad513d4b" />
